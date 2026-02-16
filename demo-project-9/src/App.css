@@ -1,0 +1,295 @@
+/* *{
+  div{
+    border: 1px solid black;
+  }
+} */
+.main{
+  max-width: 850;
+  height: 75vh;
+  display: flex;
+  margin: 100px;
+  border-radius: 16px;
+  box-shadow: 0PX 5PX 7PX;
+}
+.first{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.a1{
+  flex: 2;
+}
+.a1 img{
+  width: 100%;
+  height: 100%;
+}
+.a{
+  flex: 1;
+  text-align: center;
+  align-content: center;
+  font-size: 20px;
+  color: gray;
+}
+.a2{
+  flex: 1;
+   text-align: center;
+  align-content: center;
+  font-size: 20px;
+  color: orangered;
+   background-color: rgb(246, 189, 169);
+   border-radius: 6px;
+
+}
+.a a{
+  font-size: 30px;
+  
+}
+.second{
+  flex: 7;
+ display: flex;
+ flex-direction: column;
+
+}
+.b1{
+  flex: 1;
+  display: flex;
+}
+.e1{
+  flex: 5;
+  display: flex;
+  margin: 5px;
+  background-color: rgb(229, 226, 226);
+}
+.f1{
+  flex: 1;
+  font-size: 30px;
+  align-content: center;
+  text-align: center;
+}
+.f2 input{
+  width: 230px;
+  height: 47px;
+  background-color: rgb(229, 226, 226);
+  border: none;
+}
+.f2{
+  flex: 9;
+}
+.e2{
+  flex: 2;
+}
+.e3{
+  flex: 2;
+  text-align: center;
+  align-content:center;
+  font-weight: bold;
+  
+}
+.e4{
+  flex: 1;
+   text-align: center;
+  align-content:center;
+  font-size: 30px;
+  color: green;
+}
+.e5{
+  flex: 1;
+  text-align: center;
+  align-content:center;
+  font-size: 20px;
+  
+}
+.e6{
+  flex: 1;
+  align-content: center;
+  text-align: center;
+  
+}
+.e6 img{
+   width: 55px;
+   height: 55px;
+   border-radius: 10px;
+}
+.e7{
+  flex: 2;
+  text-align: center;
+  align-content:center;
+  font-size: 18px;
+  font-weight: bolder;
+}
+.b2{
+  flex: 9;
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(247, 235, 244, 0.862);
+  margin: 20px;
+  border-radius: 10px;
+}
+.b3{
+  flex: 1;
+  font-size: 30px;
+  font-weight:bold ;
+  padding-left: 5px;
+  align-content: center;
+}
+.b4{
+  flex: 1;
+  display: flex;
+}
+.g1{
+  flex: 7;
+  align-content:end ;
+}
+.g1 button{
+   width: 95px;
+  height: 30px;
+  margin: 12px;
+  border: none;
+  background-color: rgba(247, 235, 244, 0.862);
+  color: gray;
+  
+}
+.g1 a button{
+  width: 95px;
+  height: 30px;
+  border-bottom:3px solid orangered ;
+  color: orangered;
+}
+.g2{
+  flex: 3;
+   align-content: center;
+   text-align: center;
+   
+}
+.g2 button{
+    width: 150px;
+  height: 30px;
+  margin: 1.2px;
+  font-size: 17px;
+  background-color: rgba(247, 235, 244, 0.862);
+  border: 1px solid black;
+  border-radius: 10px;
+ 
+}
+.b5{
+  flex: 8;
+  display: flex;
+  flex-direction: column;
+}
+.c{
+  flex: 1;
+  margin: 5px;
+  border-radius: 8px;
+  display: flex;
+  
+
+  
+}
+.c1{
+  flex: 1;
+  display: flex;
+  margin: 5px;
+  border-radius: 8px;
+  
+  margin-left: 50px;
+  margin-right: -60px;
+  background-color: white;
+  border: 1px solid black;
+   box-shadow: 0px 5px 7px;
+
+}
+.d9{
+  flex: 1;
+  margin-bottom: -60px;
+  margin-top: 39px;
+  margin-left: 30px;
+  margin-right: -105px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  background-color: white;
+  border: 1px solid black;
+  box-shadow: 0px 5px 7px;
+  
+
+}
+.i{
+  flex: 1;
+  text-align: center;
+  align-content: center;
+
+}
+.i a{
+  color: red;
+}
+.d1{
+  flex: 1;
+  align-content: center;
+  text-align: center;
+}
+.d2{
+  flex: 3;
+  align-content: center;
+  
+  display: flex;
+}
+.d2 a{
+  align-content: center;
+  padding-left: 6px;
+}
+.h1{
+  flex: 1;
+  align-content: center;
+}
+.h1 img{
+   width: 35px;
+   height: 35px;
+   border-radius: 26px;
+}
+.h2{
+  flex: 5;
+  align-content: center;
+}
+.d3{
+  flex: 1;
+  align-content: center;
+  text-align: center;
+}
+
+.d4{
+  flex: 2;
+  align-content: center;
+  text-align: center;
+}
+.d5{
+  flex: 1;
+  align-content: center;
+  text-align: center;
+}
+.d5 a{
+  color: red;
+}
+.d6{
+  flex: 1;
+  align-content: center;
+  text-align: center;
+}
+.d6 n{
+  color:red;
+}
+.d6 a{
+  color: gold;
+}
+.d7{
+  flex: 1;
+  align-content: center;
+  text-align: center;
+}
+.d8{
+  flex: 1;
+  align-content: center;
+  text-align: center;
+}
+.d8 button{
+    border: none;
+}
